@@ -1,0 +1,56 @@
+# dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment variables
+.env
+.env.*
+!.env.example
+
+# build files
+dist/
+build/
+
+# logs
+logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor files
+.vscode/
+.idea/
+*.swp
+
+# coverage
+coverage/
+
+# cache
+.cache/
+.parcel-cache/
+
+# Vite specific
+.vite/
+
+# Next.js (if used later)
+.next/
+
+# temporary files
+tmp/
+temp/
+
+# system files
+*.pid
+*.seed
+*.pid.lock
+
+# local env overrides
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
